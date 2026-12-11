@@ -1,0 +1,81 @@
+/* ---------- 1. Reset básico ---------- */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* ---------- 2. Página ---------- */
+body {
+  min-height: 100vh;               /* la página mide como mínimo lo que mide la pantalla */
+  display: flex;
+  flex-direction: column;          /* main arriba, attribution abajo */
+  background-color: hsl(0, 0%, 95%);
+  font-family: "Lexend Deca", sans-serif;
+  font-size: 15px;
+}
+
+/* ---------- 3. Contenedor de las 3 tarjetas ---------- */
+.tarjetas {
+  display: flex;                   /* las 3 tarjetas, una al lado de la otra */
+  width: 920px;
+  margin: auto;                    /* en un flex vertical, auto = centrado */
+  border-radius: 10px;
+  overflow: hidden;                /* recorta las esquinas de las tarjetas de dentro */
+}
+
+/* ---------- 4. Cada tarjeta ---------- */
+.tarjeta {
+  flex: 1;                         /* las 3 reparten el ancho a partes iguales */
+  display: flex;
+  flex-direction: column;          /* icono, título, texto y botón, uno debajo de otro */
+  align-items: flex-start;         /* que nada se estire a lo ancho (sobre todo el botón) */
+  min-height: 500px;
+  padding: 48px;
+  background-color: var(--color);  /* cada tarjeta define su --color más abajo */
+}
+
+.sedanes { --color: hsl(31, 77%, 52%); }
+.suv     { --color: hsl(184, 100%, 22%); }
+.lujo    { --color: hsl(179, 100%, 13%); }
+
+.tarjeta h2 {
+  margin-top: 40px;
+  font-family: "Big Shoulders Display", sans-serif;
+  font-size: 40px;
+  font-weight: 700;
+  text-transform: uppercase;       /* en el HTML pone "Sedanes", pero en el diseño sale en MAYÚSCULAS */
+  color: hsl(0, 0%, 95%);
+}
+
+.tarjeta p {
+  margin-top: 24px;
+  line-height: 1.65;
+  color: hsla(0, 0%, 100%, 0.75);
+}
+
+/* ---------- 5. Botón ---------- */
+.boton {
+  margin-top: auto;                /* empuja el botón hasta abajo del todo */
+  padding: 14px 32px;
+  border: 2px solid hsl(0, 0%, 95%);   /* mismo color que el fondo: así en hover no "salta" */
+  border-radius: 30px;             /* radio grande = forma de píldora */
+  background-color: hsl(0, 0%, 95%);
+  color: var(--color);             /* el texto del botón usa el color de su tarjeta */
+  text-decoration: none;           /* quita el subrayado del enlace */
+}
+
+.boton:hover {
+  background-color: transparent;
+  color: hsl(0, 0%, 95%);
+}
+
+/* ---------- 6. Atribución (la que venía en el <style> del HTML) ---------- */
+.attribution {
+  padding: 16px;
+  font-size: 11px;
+  text-align: center;
+}
+.attribution a {
+  color: hsl(228, 45%, 44%);
+}
