@@ -1,0 +1,67 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body { 
+       background-color: hsl(0, 0%, 95%);
+       min-height: 100vh;
+       display: flex;
+       flex-direction: column;
+}
+
+.contenedor {
+  display: flex;
+  width: 920px;
+  margin: auto;
+  border-radius: 5px;
+  overflow: hidden;
+}
+
+.sedanes {
+    background-color: hsl(31, 77%, 52%);
+  flex: 1;
+  padding: 48px;
+  min-height: 500px;
+}
+
+.suv {
+    background-color: hsl(184, 100%, 22%);
+  flex: 1;
+  padding: 48px;
+  min-height: 500px;
+}
+
+.lujo {
+    background-color: hsl(179, 100%, 13%);
+  flex: 1;
+  padding: 48px;
+  min-height: 500px;
+}
+
+p {
+    color: hsla(0, 0%, 100%, 0.75);
+    font-size: 15px; font-weight: 400;
+    margin-top: 24px;
+    line-height: 1.65;
+    font-family: 'Lexend Deca'
+}
+
+h2 {
+    color: hsl(0, 0%, 95%);
+    font-size: 40px; font-weight: 700;
+    margin-top: 40px;
+    font-family: 'Big Shoulders Display'
+}
+
+.btn {
+    color: hsl(0, 0%, 95%);
+    font-size: 15px; font-weight: 400;
+    font-family: 'Lexend Deca'
+     padding: 14px 32px;
+  border-radius: 30px;
+  background-color: hsl(0, 0%, 95%);
+  text-decoration: none;
+}
+
