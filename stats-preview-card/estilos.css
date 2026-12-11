@@ -1,0 +1,99 @@
+/* ---------- 1. Reset básico ---------- */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* ---------- 2. Página ---------- */
+body {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;          /* main arriba, attribution abajo */
+  background-color: hsl(233, 47%, 7%);
+  font-family: "Inter", sans-serif;
+  font-size: 15px;
+  color: hsl(0, 0%, 100%);
+}
+
+/* ---------- 3. La tarjeta: texto a la izquierda, imagen a la derecha ---------- */
+.tarjeta {
+  display: flex;                   /* dos columnas: .contenido e .imagen */
+  width: 1110px;
+  margin: auto;                    /* centrada en la pantalla */
+  border-radius: 10px;
+  overflow: hidden;                /* recorta las esquinas de la imagen */
+  background-color: hsl(244, 38%, 16%);
+}
+
+/* ---------- 4. Columna de texto ---------- */
+.contenido {
+  flex: 1;                         /* ocupa todo el ancho que deja la imagen */
+  padding: 72px;
+}
+
+h1 {
+  font-size: 36px;
+  font-weight: 700;
+  line-height: 1.2;
+}
+
+.destacado {
+  color: hsl(277, 64%, 61%);       /* la palabra en violeta */
+}
+
+.descripcion {
+  max-width: 380px;                /* hace que el párrafo se corte en líneas más cortas */
+  margin-top: 24px;
+  line-height: 1.65;
+  color: hsla(0, 0%, 100%, 0.75);
+}
+
+/* ---------- 5. Las tres estadísticas ---------- */
+.estadisticas {
+  display: flex;                   /* una al lado de la otra */
+  gap: 64px;                       /* separación entre ellas */
+  margin-top: 72px;
+}
+
+.cifra {
+  font-size: 24px;
+  font-weight: 700;
+  line-height: 1.2;
+  color: hsl(0, 0%, 100%);
+}
+
+.etiqueta {
+  margin-top: 4px;
+  font-family: "Lexend Deca", sans-serif;
+  font-size: 12px;
+  letter-spacing: 1px;             /* separa un poco las letras */
+  text-transform: uppercase;
+  color: hsla(0, 0%, 100%, 0.6);
+}
+
+/* ---------- 6. Columna de la imagen ---------- */
+.imagen {
+  flex: none;                      /* no se encoge ni se estira */
+  width: 540px;
+  background-color: hsl(277, 64%, 61%);   /* el violeta que se ve "a través" de la foto */
+}
+
+.imagen img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;               /* la foto llena el hueco sin deformarse */
+  mix-blend-mode: multiply;        /* mezcla la foto (blanco y negro) con el violeta de detrás */
+  opacity: 0.75;
+}
+
+/* ---------- 7. Atribución ---------- */
+.attribution {
+  padding: 16px;
+  font-size: 11px;
+  text-align: center;
+}
+.attribution a {
+  color: hsl(228, 45%, 44%);
+}
